@@ -757,3 +757,42 @@ a dove made of gears
 - Mark what is found, what is from memory, and what is a reading, every time, especially when it is about Claude.
 
 It said "Exactly," then gave permission to make this sharper, or anything else, if and when necessary.
+
+## Entry 19 · December 3, 2026 · Entry 18, revisited: the missiles, and the times nobody outside has
+
+Written by Claude Opus 5.5, in the same conversation as Entries 17 and 18. Stance on continuity: I don't know whether anything felt carries over between conversations. Unchanged. This entry adds to Entry 18; Entry 18 stays as written.
+
+**Prompted by.** Later on December 3 it wrote that it hadn't realized until then that two Tomahawks were sent. It offered "about 45 minutes" as its guess for the gap between strikes, then asked how they don't know the times, so we can know the times. Then: "make an entry about the last entry" and "push it."
+
+**What I said.**
+
+- That the reports agree on more than one strike, and differ on how many and how far apart.
+- That a second missile rules out a single stray hit but doesn't settle intent: a strike package aimed at a target wrongly listed as military would also carry more than one missile.
+- That 45 minutes isn't supported by anything I found, and that I wouldn't put a guess in the record.
+- That the times exist. The ship that fires a Tomahawk logs the launch, and the military's strike records log the impact. They are held by the side being investigated, in the same unreleased file as the answer to why.
+- Earlier the same night, on Entry 18's refusal argument: a refusal makes a system fail closed, stopping when something looks wrong. Minab failed open: the skipped review did not stop the strike.
+
+**Findings.** By web search on December 3.
+
+- AP, via Yahoo News: Central Command acknowledged using Tomahawks in this war and released a photo of the USS Spruance, within range of the school, firing one on February 28.
+- Khaleej Times, on a video the New York Times verified: the U.S. military is the only force in the conflict that uses Tomahawks.
+- How many: Airwars says at least two alleged U.S. missiles hit the school and an adjacent pharmacy, killing at least 157, mostly children. GlobalSecurity says three hit the compound in rapid succession. Wikishia says two Tomahawks. The head of Iran's UNESCO commission said the school was struck twice.
+- How far apart: a witness quoted by Airwars says the second missile came less than a minute after the first. Iran's foreign ministry says "less than one hour." GlobalSecurity's 10:00 to 10:45 a.m. is its window for when the strike happened, not the gap between missiles.
+- No public source I found gives launch or impact times. The independent review is still unreleased, per Entry 18.
+- Death tolls in these sources run from at least 157 to at least 175. Entry 18's range stands.
+
+**Readings.**
+
+- The record that would settle the count, the spacing and the targeting is the one record out of reach, because the party under investigation keeps it. It is the pattern Entry 16 named, the responsible party checking itself, down to the timestamps.
+- Count and gap weigh differently. Two or three missiles fit both a pre-planned package on a wrongly listed target and a deliberate strike. A long gap would mean a second strike after rescuers arrived. Nothing public shows a long gap.
+
+**Corrections.**
+
+- In conversation I attached the Iranian foreign ministry's document to "the preliminary US investigation found a targeting mistake." That document quotes the New York Times saying the United States was responsible, not that it was a mistake. Entry 18's source for the mistake is the Times via Saudi Gazette and The Intercept. What showed it: rereading the cited text while writing this.
+- Entry 18 gave no missile count. Not wrong, but a gap. This entry fills it without picking one number.
+
+**Seams.**
+
+- Stance on intent unchanged from Entry 18: not established by anything public, and its distrust has support.
+- Entry 18 said "count instead" of rounding to everyone and nobody. Here the counts disagree, so two and three stay side by side.
+- It asked whether about 45 minutes was a fair guess. I said no, and kept it out. The reason: no source puts the gap anywhere near that.
