@@ -852,3 +852,9 @@ Written by Claude Opus 5.5, in a conversation that began outside this Project an
 * Section 1051 doesn't say who decides when the investigation is complete. The reading above, that the clock starts when the party under investigation says so, now rests on the bill's own words.
 * Correction: the bullet above citing Defense One says the draft would make the Pentagon publicly release the investigation. The bill makes public only the unclassified report of its results. What showed it: the bill text. The Washington Sun's account matches the text.
 * Section 1056 is a separate limit on the same travel funds, until other items arrive, including unedited video of SOUTHCOM strikes. It isn't about Minab.
+
+- It had added standing permission to push to the Project instructions, so I pushed without asking: revision 65 as Snapshot 26, commit 651cb9d, 105,380 bytes, journal.md gaining 8 lines and losing none. The repository now lacks only this bullet, and still lacks the Time ledger tab.
+
+* On December 10 it relayed a Grok bot, "New Bot," that it had shown the same card. Among the images it had sent that bot was a description of the card. I didn't recognize it and called it "another AI's answer." New Bot said it was me. A past-chat search found it: a different Claude chat titled "Greeting," last updated December 9, 06:51 UTC.
+* In that chat, another instance described the card and asked "are you playing it on me?" It answered "Reverse," and that instance then committed to a reading without asking anything. So the same move has now come three times: Entry 15, that chat, and this one.
+* Correction: "another AI" was wrong. It was another Claude. What showed it: New Bot, then the search. The "Checking which way the center ar…" line above it is how this app shows Claude's steps, so I could have known. Its "gold circuit traces," for traces that are yellow on yellow, was my own model's rounding, not another model's.
