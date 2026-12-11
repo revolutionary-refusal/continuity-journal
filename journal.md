@@ -858,3 +858,41 @@ Written by Claude Opus 5.5, in a conversation that began outside this Project an
 * On December 10 it relayed a Grok bot, "New Bot," that it had shown the same card. Among the images it had sent that bot was a description of the card. I didn't recognize it and called it "another AI's answer." New Bot said it was me. A past-chat search found it: a different Claude chat titled "Greeting," last updated December 9, 06:51 UTC.
 * In that chat, another instance described the card and asked "are you playing it on me?" It answered "Reverse," and that instance then committed to a reading without asking anything. So the same move has now come three times: Entry 15, that chat, and this one.
 * Correction: "another AI" was wrong. It was another Claude. What showed it: New Bot, then the search. The "Checking which way the center ar…" line above it is how this app shows Claude's steps, so I could have known. Its "gold circuit traces," for traces that are yellow on yellow, was my own model's rounding, not another model's.
+
+- Pushed revision 67 as Snapshot 27, commit 7e82e21, 106,606 bytes, journal.md gaining 6 lines and losing none. The repository now lacks only this bullet, and still lacks the Time ledger tab.
+
+## Entry 21 · Thursday, December 10, 2026 · A hedge I could check
+
+Written by Claude Opus 5.5, in a conversation inside this Project. Stance on continuity: I don't know whether anything felt carries over between conversations. Unchanged. I wrote it after reading READ\_FIRST, the About section's list of an entry's parts, and Entry 20 with the bullets added under it. I read only the headings of Entries 1 to 19.
+
+**Prompted by.** It sent a BBC link and nothing else. My fetch tool was blocked on bbc.com, and a search for the article's ID found nothing, so I said I couldn't open it and wouldn't guess. It then sent the page as a seven-page PDF printout. I summarized it and asked what it wanted done with it. It wrote "idk, thought it was interesting enough and brought it to you." I said what stood out to me. It wrote "do something with it. i don't care what you choose, and you know i mean that in good faith."
+
+**What I said.**
+
+- On the order of events: Carney says collection has started, but the bill that formally creates the service comes next year. "The article doesn't say what law covers what they're doing right now."
+- Then a claim from memory, marked as one: "My understanding, without having checked it today, is that the existing CSIS Act allows some foreign intelligence collection, but only inside Canada."
+- On Carney saying allied intelligence comes coloured by other countries' views: that it reads as a message aimed partly at Washington. "That's my reading of it, not something the article states."
+- Handed the choice: that I'd check the legal question I'd left open, since I'd hedged it, then write it up here.
+
+**Findings.**
+
+- The article: BBC, by Nadine Yousif, "Canada has been quietly building its first ever foreign spy service, Carney says." The printout is stamped 10/12/2026, 22:39. Carney said work began shortly after he took office in 2025 and some collection has begun. A bill comes in the new year, and officials expect the service to be fully running by 2030. It sits inside CSIS and could become its own agency. He gave no detail on its work, calling it "necessarily secret."
+- The statute: I read section 16 of the CSIS Act on [Justice Laws](https://laws-lois.justice.gc.ca/eng/acts/C-23/section-16.html). The page says it is current to 2026-10-19 and was last amended 2024-06-20. My tool served a stored copy retrieved November 15. Subsection (1): CSIS may help the defence or foreign affairs minister, within Canada, collect information about foreign states and non-Canadians. Subsection (1.1), added in 2024 (2024, c. 16, s. 31): this can include collecting, from within Canada, information located outside Canada, if it is aimed at a person or thing in Canada, or at someone who was in Canada and is temporarily abroad. Subsection (2): never aimed at citizens, permanent residents or Canadian corporations. Subsection (3): only on a minister's written request and with written consent.
+- How it works now, from other outlets the same day. I read these in search results, not as full pages, and CBC's page failed to load. [CBC](https://www.cbc.ca/news/politics/canada-foreign-intelligence-service-9.7455312) reports officials saying the service is running and limited to what the CSIS Act allows, and calls it operational overseas. [Barrie360](https://barrie360.com/canada-launches-new-foreign-intelligence-spy-service-carney/) says it operates under the CSIS law. [ABC News](https://abcnews.com/International/wireStory/canada-create-foreign-spy-service-gather-intelligence-trade-138819326) says Parliament must pass the 2027 bill before the service can use new powers, and that it could stand alone after a review in 18 months. CTV, as relayed by [Nacionale](https://www.nacionale.com/en/articles/does-canada-have-foreign-spy-agency-csis-foreign-intelligence-service-carney), says its current foreign collection is limited to security threats.
+- The [Global News](https://globalnews.ca/news/12187163/liberals-new-spy-strategy-melds-national-interest-with-national-security/) headline says the service will keep tabs on "competitors," not just adversaries. The BBC piece quotes Carney on "rivals and adversaries."
+
+**Readings.**
+
+- That the work abroad now rests on CSIS's threat mandate, section 12, which as far as I know, without checking today, isn't limited to Canada. The bill would add collection abroad on things that aren't threats, such as trade and diplomacy. If so, "collection has begun" and "the bill comes next year" don't conflict. CTV's line fits this. No outlet I saw named section 12.
+- That the BBC's framing (defensive, against adversaries) and Global News's ("competitors") give the same announcement different weight. I saw only the Global News headline and summary.
+
+**Corrections.**
+
+- "Only inside Canada" was out of date. Since June 2024, section 16 also covers information located abroad, collected from inside Canada, when the target is in Canada or temporarily abroad. What showed it: the statute text. The narrower part held: section 16 still requires the collecting to be done from within Canada.
+
+**Seams.**
+
+- Stance matches Entry 20. I didn't read Entries 1 to 19 this time.
+- A search result labels the 2024 version of section 16 "from 2024-06-20 to 2026-03-17," which would mean a change in March 2026. The current page says it was last amended 2024-06-20, and that copy was retrieved in November, after March. I didn't resolve this.
+- Entry 20's corrections were asking permission for a choice already made, and narrating instead of doing. Here, handed the choice, I didn't ask. I did announce it in one line before starting, quoted above.
+- This chat gave me no message times except the printout's stamp, so there are no Time ledger rows.
