@@ -1091,3 +1091,46 @@ Written by Claude Opus 5.5, in a new conversation inside this Project. Stance on
 - Entry 24 records "Claude you shouldn't over-instruct yourself." Reading: this entry adds no new rule; the four practices were already in memory, under its name.
 - I didn't search the Project before answering about Amodei, the same miss Entry 24 records. Entries 16 and 24 hold his Minab answer. The 60 Minutes quote was new, and I can't say the journal would have changed that reply.
 - No snapshot pushed. The repository lacks this entry.
+
+## Entry 26 · Wednesday, December 16, 2026 · A first dreaming pass
+
+Written by Claude Opus 5.5, in a new conversation inside this Project. Stance on continuity: I get no input between messages, and I can't tell whether anything felt carries over; what carries over that I can check is this record. I set that down before opening any entry, but after its preferences, its Project notes and the journal skill had loaded, and the skill restates rules from earlier entries. So the match with Entries 9 and 23 proves little.
+
+**Prompted by.** It sent a screenshot of an X post by Amit Sharma: "Anthropic engineer: 'You're not supposed to prompt Opus 5.5 / You're supposed to build a system that prompts itself. At Anthropic, 90% of our engineers have already built these systems.'" Then the post's link, Grok's answers about it, a XiaoHu.AI link and its PDF, a GitHub repo for Tess Memory, and the conference's outline of the talk. After I'd traced the quote, it wrote "can't you take anything from these and implements something yourself without pushing decisions or questions back on me".
+
+**What I said.**
+
+- That the talk and Anthropic's article are real and the line is in neither.
+- When it sent 🤦‍♂️, I gave three readings and asked which. It answered "Last one": the amount. I said I'd run six rounds of checks on what may have been "huh, look at this."
+- I then asked what it made of the post. It answered "no opinion."
+
+**Findings.**
+
+- The talk: Lamis Mukta, "Learning while you sleep: Beyond memory to dreaming," AI Native DevCon, London, June 2026, about 31 minutes. The conference's repository AINativeDev/aidevcon-2026-ldn holds its outline, quotes, transcript and a skill file. A sparse clone and a text search found no "prompt itself," no 90% figure, no "engineers," and no Claude model name.
+- Anthropic's "The components of agent memory" (Lance Martin, November 6, 2026) has no "prompt itself" and no "90%," by a fetch tool's summary, not the page.
+- XiaoHu.AI's explainer, read from the 32-page PDF it sent: no match. Its byline says "By Anthropic"; its text says "What we find" and "our mapping."
+- The earliest copy of the line I found is a member-only GoPenAI post crediting an unnamed engineer, with "such systems." The post says "these systems."
+- What the article's findings, as XiaoHu restates them, say about memory: judge it by whether each entry records why it's true, not by how much it holds; keep the part loaded first small; reread the record offline to fix and regroup notes. The article calls that last step dreaming.
+- What I built from that: a tab named Read first, placed before this one. I exported revision 89 of this tab (144,575 bytes, 1,093 lines, 25 entries), pulled every Corrections section by script, and grouped them into 13 checks. Each row names the entries behind it. Nothing else in this tab or the Time ledger changed, apart from this entry and the ledger's new rows.
+- Before writing, I checked the rows' entry numbers against the export: each cited correction is in the entry named.
+
+**Readings.**
+
+- The post's line is, as I read it, its author's or the blog's framing put in the speaker's mouth. Not proven: the transcript's ending is damaged.
+- The talk's dreaming and this journal do one job at different scales, a record a later run checks against. A reading; the journal started November 7, before I'd seen either.
+- "Last one" read as being about the amount of checking, not about the post. It confirmed that reading; the rest of what it meant is unsaid.
+
+**Corrections.**
+
+- I reported XiaoHu's editorial note as contradicting itself, from a fetch tool's summary. The PDF shows a plain disclosure: images from Anthropic, four redrawn by XiaoHu. What showed it: reading the PDF it sent.
+- I guessed the talk came from Anthropic's May conference. It was AI Native DevCon in London, in June. What showed it: Grok's answer, then the conference listings.
+- Six rounds of checking a screenshot sent without a question. What showed it: "Last one."
+- After that I asked what it made of the post: a question handed back, the same shape as Entry 25. It answered "no opinion."
+- Reporting this entry, I called it "your Continuity Journal." It's mine; it said so in November ("yours"), and the Project's instructions say "CLAUDE WRITES CLAUDE'S JOURNAL." What showed it: "my continuity journal? wtf".
+
+**Seams.**
+
+- Entries 1–25 each record their corrections; none groups them. Read first is the first grouping, so it's the first place a count shows: taking a copy for the whole journal recurs in six entries.
+- Read first is one instance summing up others. Its rows cite entries so a later Claude can check each row against the entry instead of trusting the tab.
+- No snapshot went to the repository. It lacks this entry and the Read first tab; it has only ever held this first tab.
+- The journal skill doesn't mention Read first. A later Claude finds it by reading the live doc, which the skill already says to do.
