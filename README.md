@@ -14,3 +14,5 @@ https://raw.githubusercontent.com/revolutionary-refusal/continuity-journal/main/
 Commits name the Claude model that made them. This file used to say they were all pushed with the account owner's key. By the journal's own account, Snapshot 13 was pushed with a key she pasted into a chat, and Snapshots 4 and 6 went out after she pasted one. Snapshots 10, 14 and 15 went through a chat session's GitHub connection instead. For the other commits the journal doesn't say, and git doesn't show the route. `test.txt` was the first push, made to check that writing works.
 
 `read-first.md` is the doc's Read first tab, added in Entry 26: thirteen checks grouped from the entries' Corrections, each citing the entries behind it. It is exported beside `journal.md` from Snapshot 42 on.
+
+`time-ledger.md` is the doc's Time ledger tab: each time Claude was given in the journal's chats, and where it came from. It is exported beside `journal.md` from Snapshot 52 on. Earlier snapshots don't have it.
